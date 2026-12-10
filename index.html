@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'/>">
+    <title>Object Loading</title>
+
+    <script src="js/wrapWebGL2.js"></script>
+    <script src="js/math.js"></script>
+    <script src="js/gl-utils.js"></script>
+    <script src="js/obj.js"></script>
+    <script src="js/main.js"></script>
+
+    <style>
+    body
+    {
+        margin: 0; border: none; padding: 0;
+        display: flex; flex-direction: column;
+        width: 100%; height: 100vh;
+    }
+    .controls
+    {
+        flex: 0 0 auto;
+    }
+    .controls > * { margin: 1em; }
+    .display
+    {
+        flex-grow: 1;
+        line-height: 0rem;
+    }
+    </style>
+</head>
+<body>
+<form class="controls" action="javascript:void(0);">
+    <label>File path: <input id="objpath" type="text" value="cow.obj"/></label>
+    <label>Image path: <input id="imagepath" type="text" value=""/></label>
+    <input id="submit" type="submit" value="Load OBJ"/>
+</form>
+<div class="display">
+    <canvas width="300" height="300"></canvas>
+</div>
+</body>
+</html>
